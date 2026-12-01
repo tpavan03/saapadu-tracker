@@ -3,7 +3,7 @@
 Practical guides to using and maintaining the current app. This index is populated as source-checked guides are published. See [the maintenance campaign](../maintenance-campaign.md) for its scope, schedule and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **6 / 27**.
+Published guides: **7 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -13,7 +13,7 @@ Published guides: **6 / 27**.
 | [Understand requested and estimated goal dates](requested-and-estimated-dates.md) | Published 2026-11-21 |
 | [Find familiar foods and choose servings](search-food-and-servings.md) | Published 2026-11-25 |
 | [Create a reusable custom food](create-custom-foods.md) | Published 2026-11-28 |
-| Keep daily wellness entries on the right day | Queued |
+| [Keep daily wellness entries on the right day](water-sleep-and-steps.md) | Published 2026-12-01 |
 | Understand movement credit without double counting | Queued |
 | Log workouts with duration and intensity | Queued |
 | Use the fasting timer and preserve its history | Queued |
