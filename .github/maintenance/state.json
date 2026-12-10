@@ -63,6 +63,13 @@
       "published_date": "2026-12-07",
       "published_at": "2026-12-06T22:23:40.525888+00:00",
       "source_commit": "be71f8e96aa5efd45c415a4b6f97c39d59c1b432"
+    },
+    {
+      "id": "fasting-timer-and-history",
+      "slot": 27,
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T18:21:14.480859+00:00",
+      "source_commit": "7a3cb87f74175a1364e3cd6979522729810a8d19"
     }
   ]
 }

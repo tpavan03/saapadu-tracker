@@ -3,7 +3,7 @@
 Practical guides to using and maintaining the current app. This index is populated as source-checked guides are published. See [the maintenance campaign](../maintenance-campaign.md) for its scope, schedule and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **9 / 27**.
+Published guides: **10 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -16,7 +16,7 @@ Published guides: **9 / 27**.
 | [Keep daily wellness entries on the right day](water-sleep-and-steps.md) | Published 2026-12-01 |
 | [Understand movement credit without double counting](movement-credit-explained.md) | Published 2026-12-04 |
 | [Log workouts with duration and intensity](log-and-review-workouts.md) | Published 2026-12-07 |
-| Use the fasting timer and preserve its history | Queued |
+| [Use the fasting timer and preserve its history](fasting-timer-and-history.md) | Published 2026-12-10 |
 | Move a diary with a portable backup | Queued |
 | Connect cloud history without losing an offline draft | Queued |
 | Read diary dates and historical target snapshots | Queued |
