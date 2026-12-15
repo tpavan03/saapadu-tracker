@@ -77,6 +77,13 @@
       "published_date": "2026-12-13",
       "published_at": "2026-12-13T17:51:33.195087+00:00",
       "source_commit": "75af403422d8018aa51ae6d8f84c1d3d45e9bd0e"
+    },
+    {
+      "id": "cloud-history-and-offline-drafts",
+      "slot": 33,
+      "published_date": "2026-12-16",
+      "published_at": "2026-12-15T23:14:43.112728+00:00",
+      "source_commit": "df69090fb82e2ffde1447582a7374f6a94620849"
     }
   ]
 }

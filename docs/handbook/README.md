@@ -3,7 +3,7 @@
 Practical guides to using and maintaining the current app. This index is populated as source-checked guides are published. See [the maintenance campaign](../maintenance-campaign.md) for its scope, schedule and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **11 / 27**.
+Published guides: **12 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -18,7 +18,7 @@ Published guides: **11 / 27**.
 | [Log workouts with duration and intensity](log-and-review-workouts.md) | Published 2026-12-07 |
 | [Use the fasting timer and preserve its history](fasting-timer-and-history.md) | Published 2026-12-10 |
 | [Move a diary with a portable backup](portable-backups-and-migration.md) | Published 2026-12-13 |
-| Connect cloud history without losing an offline draft | Queued |
+| [Connect cloud history without losing an offline draft](cloud-history-and-offline-drafts.md) | Published 2026-12-16 |
 | Read diary dates and historical target snapshots | Queued |
 | Read macros and next-meal prompts | Queued |
 | Navigate the night interface and verify layout changes | Queued |
