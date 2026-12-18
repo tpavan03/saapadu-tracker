@@ -84,6 +84,13 @@
       "published_date": "2026-12-16",
       "published_at": "2026-12-15T23:14:43.112728+00:00",
       "source_commit": "df69090fb82e2ffde1447582a7374f6a94620849"
+    },
+    {
+      "id": "calendar-and-historical-targets",
+      "slot": 36,
+      "published_date": "2026-12-19",
+      "published_at": "2026-12-18T19:47:08.432862+00:00",
+      "source_commit": "da8f5545b63a9ef85bfd8a8032dd12f2f25d39b1"
     }
   ]
 }
