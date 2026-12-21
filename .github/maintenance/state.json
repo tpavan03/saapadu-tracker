@@ -91,6 +91,13 @@
       "published_date": "2026-12-19",
       "published_at": "2026-12-18T19:47:08.432862+00:00",
       "source_commit": "da8f5545b63a9ef85bfd8a8032dd12f2f25d39b1"
+    },
+    {
+      "id": "macros-and-next-meal-prompts",
+      "slot": 39,
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-21T22:38:46.946231+00:00",
+      "source_commit": "74c61f5bb5008e052ca0a71bd72ffbee36a6fa35"
     }
   ]
 }
