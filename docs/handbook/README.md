@@ -3,7 +3,7 @@
 Practical guides to using and maintaining the current app. This index is populated as source-checked guides are published. See [the maintenance campaign](../maintenance-campaign.md) for its scope, schedule and stop controls.
 
 <!-- maintenance:begin -->
-Published guides: **14 / 27**.
+Published guides: **15 / 27**.
 
 | Guide | Status |
 | --- | --- |
@@ -21,7 +21,7 @@ Published guides: **14 / 27**.
 | [Connect cloud history without losing an offline draft](cloud-history-and-offline-drafts.md) | Published 2026-12-16 |
 | [Read diary dates and historical target snapshots](calendar-and-historical-targets.md) | Published 2026-12-19 |
 | [Read macros and next-meal prompts](macros-and-next-meal-prompts.md) | Published 2026-12-22 |
-| Navigate the night interface and verify layout changes | Queued |
+| [Navigate the night interface and verify layout changes](night-interface-and-local-navigation.md) | Published 2026-12-25 |
 | Connect Health Connect for read-only imports | Queued |
 | Understand how imported health data meets your own entries | Queued |
 | Turn on meal and evening log reminders | Queued |

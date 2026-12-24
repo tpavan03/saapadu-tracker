@@ -98,6 +98,13 @@
       "published_date": "2026-12-22",
       "published_at": "2026-12-21T22:38:46.946231+00:00",
       "source_commit": "74c61f5bb5008e052ca0a71bd72ffbee36a6fa35"
+    },
+    {
+      "id": "night-interface-and-local-navigation",
+      "slot": 42,
+      "published_date": "2026-12-25",
+      "published_at": "2026-12-24T20:40:38.698799+00:00",
+      "source_commit": "5326786c2b928cf35a5cdeceefe3d6ae3b6dee50"
     }
   ]
 }
